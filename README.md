@@ -43,7 +43,9 @@ Funciona en computador y celular, en modo claro y oscuro, y está en español.
 2. Pulsa `New project`.
    - **Name:** `social-hub`
    - **Database Password:** pulsa `Generate a password` y **guárdala** en tu bloc de notas.
-   - **Region:** elige `South America (São Paulo)`, la más cercana a Colombia.
+   - **Region:** elige `South America (São Paulo)`, la más cercana a Colombia. Si solo ves `Americas`, pulsa `Need a specific region?` para elegirla.
+   - **GitHub (optional):** déjalo vacío.
+   - **Data access:** deja marcado `Enable Data API`. Las otras dos casillas pueden quedar como estén: `setup.sql` configura los permisos y la seguridad por su cuenta.
    - Pulsa `Create new project` y espera 1 o 2 minutos.
 3. En el menú de la izquierda, abre `SQL Editor` y pulsa `New query`.
 4. En GitHub, abre el archivo [`supabase/setup.sql`](supabase/setup.sql), pulsa el botón **Copy raw file** (dos cuadraditos) y pega todo en el editor de Supabase.

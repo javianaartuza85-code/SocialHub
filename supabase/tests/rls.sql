@@ -64,7 +64,11 @@ reset role;
 -- Anónimo: no ve nada
 set local role anon;
 do $$ begin
-  assert (select count(*) from public.clients) = 0, 'anónimo NO debería ver clientes';
+  -- Sin sesión: o no tiene permiso para leer la tabla, o no ve ninguna fila
+  begin
+    assert (select count(*) from public.clients) = 0, 'anónimo NO debería ver clientes';
+  exception when insufficient_privilege then null;
+  end;
 end $$;
 reset role;
 
